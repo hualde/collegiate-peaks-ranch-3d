@@ -1,0 +1,112 @@
+{
+  "property": {
+    "name": "Collegiate Peaks Ranch",
+    "subtitle": "Chaffee County, CO \u00b7 150\u00b1 Acres \u00b7 $5,800,000",
+    "address": "14150 US Highway 285, Salida, CO 81201",
+    "acres": 151.45,
+    "acresLabel": "150\u00b1 Acres",
+    "price": "$5,800,000",
+    "county": "Chaffee County, Colorado",
+    "brokerage": "Fay Ranches",
+    "brokerName": "J. Vidamour",
+    "listingUrl": "https://fayranches.com/property/collegiate-peaks-ranch-colorado/",
+    "elevationRangeFt": [
+      7640,
+      7941
+    ],
+    "highestPeakFt": 14219,
+    "parcelsCount": 3,
+    "usfsDistanceMiles": 2.15
+  },
+  "origin": {
+    "lon": -106.099428,
+    "lat": 38.62547,
+    "mPerDegLon": 87081.31423073067,
+    "mPerDegLat": 111009.41167857264,
+    "baseElevationM": 2382.71
+  },
+  "inner": {
+    "minE": -1600.0,
+    "maxE": 1600.0,
+    "minN": -1600.0,
+    "maxN": 1600.0,
+    "nx": 513,
+    "nz": 513,
+    "step": 6.25,
+    "minElevM": 2238.061,
+    "maxElevM": 2529.542
+  },
+  "outer": {
+    "minE": -16800.0,
+    "maxE": 11200.0,
+    "minN": -12800.0,
+    "maxN": 16000.0,
+    "nx": 561,
+    "nz": 577,
+    "step": 50.0,
+    "minElevM": 2124.696,
+    "maxElevM": 4334.033,
+    "holeCol0": 304,
+    "holeCol1": 368,
+    "holeRow0": 288,
+    "holeRow1": 352
+  },
+  "chm": {
+    "size": 512,
+    "maxHeightM": 40.0
+  },
+  "stats": {
+    "treeCount": 26955,
+    "hydroSegments": 647,
+    "roadsCount": 297,
+    "buildingsCount": 4
+  },
+  "anchors": {
+    "ridgeCrest": [
+      -637.5,
+      -262.5
+    ],
+    "us285Access": [
+      1838.5,
+      393.9
+    ],
+    "arkansasRiver": [
+      3015.8,
+      308.4
+    ],
+    "brownsCreek": [
+      -2200.1,
+      6026.4
+    ],
+    "usfsBorder": [
+      -3166.9,
+      1376.0
+    ],
+    "mtShavano": [
+      -12150.0,
+      -200.0,
+      14177
+    ],
+    "mtAntero": [
+      -12750.0,
+      4550.0,
+      14219
+    ],
+    "mtPrinceton": [
+      -12450.0,
+      11100.0,
+      14163
+    ],
+    "tabeguachePeak": [
+      -13150.0,
+      350.0,
+      14112
+    ]
+  },
+  "sources": [
+    "USGS 3DEP 1m LiDAR Bare-Earth DEM & 2020 QL2 Classified Point Cloud (CO_SanLuisJuanMiguel_2_2020)",
+    "USGS NAIP High-Resolution (30cm) Colorado Aerial Orthoimagery",
+    "Chaffee County Cadastral Parcel GIS (2026) & BLM/USFS Surface Management Agency (San Isabel NF, BLM & CO State Lands)",
+    "USGS NHD High-Resolution Hydrography (Arkansas River Valley) & National Map Transportation"
+  ]
+}
